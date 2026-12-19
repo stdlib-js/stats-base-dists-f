@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -36,6 +36,11 @@ This release closes the following issue:
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`908c170`](https://github.com/stdlib-js/stdlib/commit/908c17040acb7d67c13b2d3d15e3786bb2b86bec) - **docs:** fix README equations in `stats/base/dists/f` [(#16223)](https://github.com/stdlib-js/stdlib/pull/16223) _(by Prashant Kumar Yadav)_
+-   [`4ff1612`](https://github.com/stdlib-js/stdlib/commit/4ff16126926ce482b471012528ec526d39cdd1d2) - **build:** upgrade Boost & compile C++ test fixture runners w C++14 [(#16545)](https://github.com/stdlib-js/stdlib/pull/16545) _(by Mara Averick)_
 -   [`d06f1b1`](https://github.com/stdlib-js/stdlib/commit/d06f1b1697876b9ce61a64b771c59a8258ffac4e) - **docs:** fix parameter names [(#15928)](https://github.com/stdlib-js/stdlib/pull/15928) _(by Philipp Burckhardt)_
 -   [`16cbdd1`](https://github.com/stdlib-js/stdlib/commit/16cbdd1b583a02b71073d54b0be447865ab3d92e) - **feat:** add C implementation for `stats/base/dists/f/cdf` [(#14692)](https://github.com/stdlib-js/stdlib/pull/14692) _(by Philipp Burckhardt, Karan Anand)_
 -   [`93262c2`](https://github.com/stdlib-js/stdlib/commit/93262c260032936836c2eb5d20470d40e01febdc) - **feat:** add C implementations for beta prime and F distribution quantile [(#15388)](https://github.com/stdlib-js/stdlib/pull/15388) [(#15410)](https://github.com/stdlib-js/stdlib/pull/15410) _(by Philipp Burckhardt, Karan Anand)_
@@ -72,7 +77,7 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
@@ -80,7 +85,9 @@ A total of 7 people contributed to this release. Thank you to the following cont
 -   Kamal Singh Rautela
 -   Karan Anand
 -   Lokesh Ranjan
+-   Mara Averick
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 
 </section>
 
